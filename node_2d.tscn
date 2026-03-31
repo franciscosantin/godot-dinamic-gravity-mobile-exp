@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://cb5ptdc62bj0r"]
+
+[ext_resource type="Script" uid="uid://vjlfurjw6vnu" path="res://node_2d.gd" id="1_wtcfe"]
+[ext_resource type="PackedScene" uid="uid://b6logb7dl3vh6" path="res://wall.tscn" id="2_0e48y"]
+[ext_resource type="PackedScene" uid="uid://dpqjl2ngck3sb" path="res://thing.tscn" id="2_epypp"]
+[ext_resource type="Texture2D" uid="uid://bul1rcjpc32br" path="res://icon.svg" id="4_0hol4"]
+[ext_resource type="Script" uid="uid://qo2qjjtmom2p" path="res://area_2d.gd" id="5_q6r6c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
+size = Vector2(1001, 646)
+
+[node name="Node2D" type="Node2D" unique_id=258188660]
+script = ExtResource("1_wtcfe")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=141498911]
+position = Vector2(-177, -97)
+gravity_space_override = 3
+script = ExtResource("5_q6r6c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1620017123]
+position = Vector2(677, 419)
+shape = SubResource("RectangleShape2D_0hol4")
+
+[node name="Control" type="Control" parent="." unique_id=669914375]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureButton" type="TextureButton" parent="Control" unique_id=1328824188]
+layout_mode = 0
+offset_left = 218.0
+offset_top = 300.0
+offset_right = 258.0
+offset_bottom = 340.0
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/TextureButton" unique_id=535796387]
+position = Vector2(-48.999996, -139)
+scale = Vector2(0.5, 0.3671875)
+texture = ExtResource("4_0hol4")
+
+[node name="Button" type="Button" parent="Control" unique_id=348541515]
+layout_mode = 0
+offset_left = 163.0
+offset_top = 424.0
+offset_right = 250.0
+offset_bottom = 499.0
+
+[node name="Node2D2" parent="." unique_id=1264541001 instance=ExtResource("2_0e48y")]
+position = Vector2(61, 589)
+
+[node name="Node2D5" parent="." unique_id=1499705183 instance=ExtResource("2_0e48y")]
+position = Vector2(98, 65)
+
+[node name="Node2D3" parent="." unique_id=1604184190 instance=ExtResource("2_0e48y")]
+position = Vector2(921, 64)
+rotation = 1.5707964
+
+[node name="Node2D4" parent="." unique_id=794486475 instance=ExtResource("2_0e48y")]
+position = Vector2(65, 64)
+rotation = 1.5707964
+
+[node name="Node2D" parent="." unique_id=1301297608 instance=ExtResource("2_epypp")]
+position = Vector2(474, 299)
+
+[connection signal="button_down" from="Control/TextureButton" to="." method="_on_texture_button_button_down"]
+[connection signal="pressed" from="Control/TextureButton" to="." method="_on_texture_button_pressed"]
+[connection signal="pressed" from="Control/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button" to="Area2D" method="_on_button_pressed"]
