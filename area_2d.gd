@@ -14,7 +14,7 @@ func _process(delta: float) -> void:
 	
 func _physics_process(delta: float) -> void:
 	var real_g = Input.get_gravity()
-	gravity_direction = Vector2(real_g.x, real_g.y)
+	gravity_direction = Vector2(real_g.x, -real_g.y)
 	actualizar_cuerpos()
 	
 	
