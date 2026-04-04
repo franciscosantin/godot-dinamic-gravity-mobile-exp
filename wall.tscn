@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b6logb7dl3vh6"]
 
-[ext_resource type="Texture2D" uid="uid://bul1rcjpc32br" path="res://icon.svg" id="1_xxgf6"]
+[ext_resource type="Texture2D" uid="uid://y877ly1ptvsw" path="res://sprite maredes.jpg" id="1_xxgf6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wtcfe"]
 size = Vector2(858, 127)
@@ -10,8 +10,8 @@ size = Vector2(858, 127)
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=698869984]
 
 [node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1668135929]
-position = Vector2(365.5, 0)
-scale = Vector2(6.7109375, 1)
+position = Vector2(365.49997, 1.1920929e-06)
+scale = Vector2(2.3805554, 0.35555556)
 texture = ExtResource("1_xxgf6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1276549551]

@@ -1,20 +1,21 @@
 [gd_scene format=3 uid="uid://dpqjl2ngck3sb"]
 
-[ext_resource type="Texture2D" uid="uid://bul1rcjpc32br" path="res://test/icon.svg" id="1_imm6j"]
-[ext_resource type="Script" uid="uid://def0vrryed8ft" path="res://rigid_body_2d.gd" id="1_kx3x8"]
+[ext_resource type="Script" uid="uid://def0vrryed8ft" path="res://character_body_2d.gd" id="1_kx3x8"]
+[ext_resource type="Texture2D" uid="uid://unw0hhwikubf" path="res://sprite personaje.png" id="2_kx3x8"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_wtcfe"]
-radius = 66.1211
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gy57j"]
+size = Vector2(78, 202)
 
 [node name="Node2D" type="Node2D" unique_id=1301297608]
 
-[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1455565387]
+[node name="CharacterBody" type="CharacterBody2D" parent="." unique_id=1384768422]
 script = ExtResource("1_kx3x8")
 
-[node name="Camera2D" type="Camera2D" parent="RigidBody2D" unique_id=835296960]
+[node name="Camera2D" type="Camera2D" parent="CharacterBody" unique_id=835296960]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=890865410 groups=["gravity_reactors"]]
-shape = SubResource("CircleShape2D_wtcfe")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody" unique_id=890865410 groups=["gravity_reactors"]]
+position = Vector2(-2, -4)
+shape = SubResource("RectangleShape2D_gy57j")
 
-[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=1051465508]
-texture = ExtResource("1_imm6j")
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody" unique_id=1051465508]
+texture = ExtResource("2_kx3x8")

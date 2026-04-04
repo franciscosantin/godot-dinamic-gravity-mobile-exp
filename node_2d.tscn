@@ -8,6 +8,21 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
 size = Vector2(8640, 6154)
 
+[sub_resource type="GDScript" id="GDScript_0hol4"]
+script/source = "extends Node2D
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	
+	pass
+	
+"
+
 [node name="Node2D" type="Node2D" unique_id=258188660]
 script = ExtResource("1_wtcfe")
 
@@ -22,18 +37,9 @@ script = ExtResource("5_q6r6c")
 position = Vector2(4146, 2584)
 shape = SubResource("RectangleShape2D_0hol4")
 
-[node name="Control" type="Control" parent="." unique_id=669914375]
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="Button" type="Button" parent="Control" unique_id=348541515]
-layout_mode = 0
-offset_left = 163.0
-offset_top = 424.0
-offset_right = 250.0
-offset_bottom = 499.0
+[node name="Node2D4" parent="Area2D" unique_id=794486475 instance=ExtResource("2_0e48y")]
+position = Vector2(31, 2)
+rotation = 1.5707964
 
 [node name="Node2D2" parent="." unique_id=1264541001 instance=ExtResource("2_0e48y")]
 position = Vector2(61, 589)
@@ -41,174 +47,79 @@ position = Vector2(61, 589)
 [node name="Node2D5" parent="." unique_id=1499705183 instance=ExtResource("2_0e48y")]
 position = Vector2(147, 13)
 
-[node name="Node2D10" parent="." unique_id=794486475 instance=ExtResource("2_0e48y")]
-position = Vector2(1948, 2642)
-rotation = -2.5062933
-scale = Vector2(1.0000004, 1.0000004)
-
-[node name="Node2D17" parent="." unique_id=625724398 instance=ExtResource("2_0e48y")]
-position = Vector2(1345.9998, 2188)
-rotation = -1.2007904
-scale = Vector2(1.0000031, 1.0000031)
-
-[node name="Node2D27" parent="." unique_id=2103760544 instance=ExtResource("2_0e48y")]
-position = Vector2(2384.001, 3808.9993)
-rotation = 0.4886581
-scale = Vector2(1.0000257, 1.0000257)
-
-[node name="Node2D26" parent="." unique_id=776351440 instance=ExtResource("2_0e48y")]
-position = Vector2(4268, 2606)
-rotation = -1.7470746
-scale = Vector2(1.0000231, 1.0000231)
-
-[node name="Node2D25" parent="." unique_id=274154069 instance=ExtResource("2_0e48y")]
-position = Vector2(3317, 2817.9998)
-rotation = 2.8815386
-scale = Vector2(1.0000206, 1.0000206)
-
-[node name="Node2D24" parent="." unique_id=1139748059 instance=ExtResource("2_0e48y")]
-position = Vector2(3868.0005, 3958.0005)
-rotation = 2.8553348
-scale = Vector2(1.0000181, 1.0000181)
-
-[node name="Node2D37" parent="." unique_id=2030696495 instance=ExtResource("2_0e48y")]
-position = Vector2(5053, 2990)
-rotation = -1.3002701
-scale = Vector2(1.0001414, 1.0001414)
-
-[node name="Node2D36" parent="." unique_id=987311035 instance=ExtResource("2_0e48y")]
-position = Vector2(4480, 3465.0002)
-rotation = -0.6108651
-scale = Vector2(1.0001285, 1.0001285)
-
-[node name="Node2D35" parent="." unique_id=173476266 instance=ExtResource("2_0e48y")]
-position = Vector2(6956, 2105)
-rotation = 1.3578662
-scale = Vector2(1.0001156, 1.0001156)
-
-[node name="Node2D34" parent="." unique_id=851999991 instance=ExtResource("2_0e48y")]
-position = Vector2(5042.9995, 1181)
-rotation = 0.767945
-scale = Vector2(1.0001028, 1.0001028)
-
-[node name="Node2D33" parent="." unique_id=585502524 instance=ExtResource("2_0e48y")]
-position = Vector2(7108.0005, 2860.0005)
-rotation = 2.7838001
-scale = Vector2(1.0000899, 1.0000899)
-
-[node name="Node2D31" parent="." unique_id=30302216 instance=ExtResource("2_0e48y")]
-position = Vector2(6433.001, 1543.9999)
-rotation = 0.863938
-scale = Vector2(1.000077, 1.000077)
-
-[node name="Node2D30" parent="." unique_id=1190015836 instance=ExtResource("2_0e48y")]
-position = Vector2(4987.001, 1189.999)
-rotation = 2.8361602
-scale = Vector2(1.0000641, 1.0000641)
-
-[node name="Node2D29" parent="." unique_id=1730765777 instance=ExtResource("2_0e48y")]
-position = Vector2(6418.0005, 3110)
-rotation = -2.989749
-scale = Vector2(1.0000513, 1.0000513)
-
-[node name="Node2D28" parent="." unique_id=86664518 instance=ExtResource("2_0e48y")]
-position = Vector2(5662.001, 2990.0005)
-rotation = -2.0682151
-scale = Vector2(1.0000385, 1.0000385)
-
-[node name="Node2D32" parent="." unique_id=991392981 instance=ExtResource("2_0e48y")]
-position = Vector2(5574.0005, 1720.0001)
-rotation = -0.33161256
-scale = Vector2(1.0000256, 1.0000256)
-
-[node name="Node2D23" parent="." unique_id=625615728 instance=ExtResource("2_0e48y")]
-position = Vector2(4154, 1151.0001)
-rotation = 1.549832
-scale = Vector2(1.0000155, 1.0000155)
-
-[node name="Node2D22" parent="." unique_id=103294490 instance=ExtResource("2_0e48y")]
-position = Vector2(3865.0005, 3981.9995)
-rotation = -0.6894051
-scale = Vector2(1.0000129, 1.0000129)
-
-[node name="Node2D21" parent="." unique_id=13786786 instance=ExtResource("2_0e48y")]
-position = Vector2(3875, 3160)
-rotation = -1.0611738
-scale = Vector2(1.0000103, 1.0000103)
-
-[node name="Node2D20" parent="." unique_id=1009676070 instance=ExtResource("2_0e48y")]
-position = Vector2(2376, 3756)
-rotation = -1.3194689
-scale = Vector2(1.0000077, 1.0000077)
-
-[node name="Node2D19" parent="." unique_id=1774734900 instance=ExtResource("2_0e48y")]
-position = Vector2(3828, 3166)
-rotation = 2.7279496
-scale = Vector2(1.0000051, 1.0000051)
-
-[node name="Node2D16" parent="." unique_id=343676688 instance=ExtResource("2_0e48y")]
-position = Vector2(3583.0002, 2061)
-rotation = 1.9338248
-scale = Vector2(1.0000026, 1.0000026)
-
-[node name="Node2D15" parent="." unique_id=1142924395 instance=ExtResource("2_0e48y")]
-position = Vector2(3585, 2030)
-rotation = -2.471389
-scale = Vector2(1.0000023, 1.0000023)
-
-[node name="Node2D18" parent="." unique_id=1803943630 instance=ExtResource("2_0e48y")]
-position = Vector2(3304.9998, 1028.9999)
-rotation = 0.0349042
-scale = Vector2(1.0000019, 1.0000019)
-
-[node name="Node2D14" parent="." unique_id=1474686615 instance=ExtResource("2_0e48y")]
-position = Vector2(2666, 2277)
-rotation = 2.5411975
-scale = Vector2(1.0000014, 1.0000014)
-
-[node name="Node2D13" parent="." unique_id=362385541 instance=ExtResource("2_0e48y")]
-position = Vector2(2756, 2277)
-rotation = -1.2356945
-scale = Vector2(1.0000011, 1.0000011)
-
-[node name="Node2D12" parent="." unique_id=1754214608 instance=ExtResource("2_0e48y")]
-position = Vector2(2535.9998, 302)
-rotation = 3.286455
-scale = Vector2(1.0000007, 1.0000007)
-
-[node name="Node2D11" parent="." unique_id=2026448704 instance=ExtResource("2_0e48y")]
-position = Vector2(3270, 977.00024)
-rotation = -2.5062933
-scale = Vector2(1.0000004, 1.0000004)
-
-[node name="Node2D9" parent="." unique_id=1603920100 instance=ExtResource("2_0e48y")]
-position = Vector2(2409, 1008)
-rotation = -1.2531466
-scale = Vector2(1.0000001, 1.0000001)
-
-[node name="Node2D8" parent="." unique_id=1993965600 instance=ExtResource("2_0e48y")]
-position = Vector2(2393, 1042)
-rotation = 1.787217
-scale = Vector2(1.0000001, 1.0000001)
-
-[node name="Node2D7" parent="." unique_id=472122424 instance=ExtResource("2_0e48y")]
-position = Vector2(1604.0002, 1417)
-rotation = -1.4556047
-
-[node name="Node2D6" parent="." unique_id=1961698899 instance=ExtResource("2_0e48y")]
-position = Vector2(975, 17.000008)
-rotation = 0.20245807
-
-[node name="Node2D3" parent="." unique_id=1604184190 instance=ExtResource("2_0e48y")]
-position = Vector2(1611, 687)
-rotation = 3.2428217
-
 [node name="Node2D4" parent="." unique_id=1655335605 instance=ExtResource("2_0e48y")]
 position = Vector2(31, 2)
 rotation = 1.5707964
 
+[node name="Node2D6" parent="." unique_id=1409354862 instance=ExtResource("2_0e48y")]
+position = Vector2(1009, 15)
+
+[node name="Node2D9" parent="." unique_id=868567810 instance=ExtResource("2_0e48y")]
+position = Vector2(1624, 17)
+
+[node name="Node2D10" parent="." unique_id=1143239228 instance=ExtResource("2_0e48y")]
+position = Vector2(1624, 17)
+
+[node name="Node2D25" parent="." unique_id=869132684 instance=ExtResource("2_0e48y")]
+position = Vector2(2476, 14)
+
+[node name="Node2D7" parent="." unique_id=163550614 instance=ExtResource("2_0e48y")]
+position = Vector2(918, 588)
+
+[node name="Node2D13" parent="." unique_id=886291309 instance=ExtResource("2_0e48y")]
+position = Vector2(1496, 1738)
+
+[node name="Node2D14" parent="." unique_id=354402495 instance=ExtResource("2_0e48y")]
+position = Vector2(630, 1738)
+
+[node name="Node2D18" parent="." unique_id=1609484723 instance=ExtResource("2_0e48y")]
+position = Vector2(132, 2440)
+
+[node name="Node2D19" parent="." unique_id=109098748 instance=ExtResource("2_0e48y")]
+position = Vector2(981, 2440)
+
+[node name="Node2D20" parent="." unique_id=2087443028 instance=ExtResource("2_0e48y")]
+position = Vector2(1837, 2440)
+
+[node name="Node2D21" parent="." unique_id=1067151967 instance=ExtResource("2_0e48y")]
+position = Vector2(2693, 2440)
+
+[node name="Node2D8" parent="." unique_id=19175981 instance=ExtResource("2_0e48y")]
+position = Vector2(1776, 592)
+rotation = 1.5707964
+
+[node name="Node2D15" parent="." unique_id=52278858 instance=ExtResource("2_0e48y")]
+position = Vector2(626, 1006)
+rotation = 1.5707964
+
+[node name="Node2D16" parent="." unique_id=1286273439 instance=ExtResource("2_0e48y")]
+position = Vector2(31, 852)
+rotation = 1.5707964
+
+[node name="Node2D17" parent="." unique_id=974289498 instance=ExtResource("2_0e48y")]
+position = Vector2(24, 1711)
+rotation = 1.5707964
+
+[node name="Node2D11" parent="." unique_id=659140153 instance=ExtResource("2_0e48y")]
+position = Vector2(2357, 143)
+rotation = 1.5707964
+
+[node name="Node2D12" parent="." unique_id=869410567 instance=ExtResource("2_0e48y")]
+position = Vector2(2356, 992)
+rotation = 1.5707964
+
+[node name="Node2D22" parent="." unique_id=1279917367 instance=ExtResource("2_0e48y")]
+position = Vector2(3425, 1590)
+rotation = 1.5707964
+
+[node name="Node2D23" parent="." unique_id=44955760 instance=ExtResource("2_0e48y")]
+position = Vector2(3428, 741)
+rotation = 1.5707964
+
+[node name="Node2D24" parent="." unique_id=698888094 instance=ExtResource("2_0e48y")]
+position = Vector2(3325, -45)
+rotation = 1.5707964
+
 [node name="Node2D" parent="." unique_id=1301297608 instance=ExtResource("2_epypp")]
 position = Vector2(474, 299)
-
-[connection signal="pressed" from="Control/Button" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="Control/Button" to="Area2D" method="_on_button_pressed"]
+script = SubResource("GDScript_0hol4")
